@@ -95,12 +95,7 @@
   .tile.big .badge svg { width: 48px; height: 48px; }
   .tile.big .label { font-size: clamp(1.3rem, 6vw, 1.7rem); letter-spacing: .04em; }
 
-  /* Mobil: třetí dlaždice přes celou šířku, ať nezůstane sama v půlce */
-  .grid.three .tile:last-child { grid-column: 1 / -1; }
-
   @media (min-width: 560px) {
-    .grid.three { grid-template-columns: repeat(3, 1fr); }
-    .grid.three .tile:last-child { grid-column: auto; }
     .tile { min-height: 180px; }
     .tile.big { min-height: 250px; }
   }
@@ -126,7 +121,7 @@
       </a>
     </div>
 
-    <div class="grid three">
+    <div class="grid">
       <a class="tile" href="https://svtbmv.github.io/vykony/">
         <span class="badge">
           <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -155,6 +150,16 @@
           </svg>
         </span>
         <span class="label">Roční přehled</span>
+      </a>
+      <a class="tile" href="https://svtbmv.github.io/MVKMPOK/">
+        <span class="badge">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M3 12h5.5M15.5 12H21"/>
+            <circle cx="12" cy="12" r="3.5"/>
+          </svg>
+        </span>
+        <span class="label">Pokemon</span>
       </a>
     </div>
   </div>
